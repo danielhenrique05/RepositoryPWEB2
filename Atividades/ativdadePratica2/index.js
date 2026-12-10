@@ -4,4 +4,10 @@ const listaTarefas = document.getElementById("listaTarefas");
 
 function novaTarefa() {
   const nomeTarefa = campoEntrada.value.trim();
+
+  if (nomeTarefa === "") {
+    campoEntrada.classList.add("input-erro");
+    setTimeout(() => campoEntrada.classList.remove("input-erro"), 1500);
+    return;
+  }
 }
